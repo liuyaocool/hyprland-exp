@@ -2,6 +2,17 @@
 
 hyprland 的扩展程序
 
+## usage
+
+```
+Usage: 
+    - workspace [num>=0]
+    - movetoworkspacesilent [num>=0]
+```
+
+- `workspace`: 当前显示器内切换
+- `movetoworkspacesilent`: 当前显示器内移动
+
 # 开发文档
 
 [开发文档](https://docs.rs/hyprland/latest/hyprland/)
@@ -25,14 +36,3 @@ hyprland 的扩展程序
     bind=$MOD SHIFT,1,$move 1
     bind=$MOD SHIFT,2,$move 2
     ```
-
-# usage
-
-```
-Usage: 
-    - workspace [num>=0]
-    - movetoworkspacesilent [num>=0]
-```
-
-- `workspace`: 当前显示器内切换
-- `movetoworkspacesilent`: 当前显示器内移动
